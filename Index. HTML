@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreelatha Belmanchi | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav class="navbar">
+    <div class="logo">Shreelatha.</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+
+<section id="home" class="hero">
+
+    <div class="hero-text">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Shreelatha Belmanchi</h1>
+
+        <h2>Aspiring Product Manager</h2>
+
+        <p>
+            First Year Information Science Engineering Student at REVA University,
+            passionate about Product Management, Product Marketing,
+            Technology, Leadership and Innovation.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="profile.jpg" alt="Profile">
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about-box">
+
+<p>
+
+Hello!
+
+My name is <strong>Shreelatha Belmanchi</strong>. I am 18 years old and currently pursuing my Bachelor's degree in Information Science Engineering at REVA University, Bangalore.
+
+I aspire to become a Product Manager because I enjoy solving real-world problems, understanding customer needs, creating innovative products and working with people.
+
+My strengths include communication, teamwork, leadership and learning new technologies.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>University</h3>
+
+<p>REVA University</p>
+
+</div>
+
+<div class="card">
+
+<h3>Course</h3>
+
+<p>Information Science Engineering</p>
+
+</div>
+
+<div class="card">
+
+<h3>Year</h3>
+
+<p>1st Year</p>
+
+</div>
+
+<div class="card">
+
+<h3>City</h3>
+
+<p>Bangalore, Karnataka</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="cards">
+
+<div class="card">Communication</div>
+
+<div class="card">Leadership</div>
+
+<div class="card">Product Management</div>
+
+<div class="card">Product Marketing</div>
+
+<div class="card">Problem Solving</div>
+
+<div class="card">Public Speaking</div>
+
+<div class="card">HTML</div>
+
+<div class="card">CSS</div>
+
+<div class="card">Python</div>
+
+<div class="card">Teamwork</div>
+
+</div>
+
+</section>
+
+<!-- Languages -->
+
+<section>
+
+<h2 class="title">Languages</h2>
+
+<div class="cards">
+
+<div class="card">English</div>
+
+<div class="card">Hindi</div>
+
+<div class="card">Kannada</div>
+
+<div class="card">Telugu</div>
+
+</div>
+
+</section>
+
+<!-- Career Objective -->
+
+<section>
+
+<h2 class="title">Career Objective</h2>
+
+<div class="about-box">
+
+<p>
+
+To build a successful career as a Product Manager where I can combine technology, business and creativity to develop impactful products that improve users' lives.
+
+I am particularly interested in Product Marketing, User Experience and Business Strategy.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>
+A responsive personal portfolio website created using HTML, CSS and JavaScript.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Python Programs</h3>
+
+<p>
+Developed multiple Python programs as part of academic learning and practice.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Certificates -->
+
+<section id="certificates">
+
+<h2 class="title">Certificates</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Python Certificate 1</h3>
+
+<a href="py11.pdf" target="_blank">View Certificate</a>
+
+</div>
+
+<div class="card">
+
+<h3>Python Certificate 2</h3>
+
+<a href="py22.pdf" target="_blank">View Certificate</a>
+
+</div>
+
+<div class="card">
+
+<h3>Python Certificate 3</h3>
+
+<a href="py33.pdf" target="_blank">View Certificate</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="about-box">
+
+<p><strong>Name:</strong> Shreelatha Belmanchi</p>
+
+<p><strong>City:</strong> Bangalore</p>
+
+<p><strong>University:</strong> REVA University</p>
+
+<p><strong>LinkedIn:</strong> Shreelatha Belmanchi</p>
+
+<p><strong>Email:</strong> your-email@example.com</p>
+
+<p><strong>Career Goal:</strong> Product Manager specializing in Product Marketing.</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shreelatha Belmanchi | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
